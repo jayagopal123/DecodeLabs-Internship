@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DecodeLabs Internship - Task Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Semantic Header Area -->
+    <header role="banner" class="main-header">
+        <h1>DECODELABS INTERNAL HUB</h1>
+        <p>Batch 2026 | Full-Stack Engineering Platform</p>
+    </header>
+
+    <!-- Nav Container -->
+    <nav class="nav-container">
+        <span class="logo">Digital Craftsmanship</span>
+        <div class="nav-links">
+            <a href="#" class="active">Task Hub</a>
+            <a href="#">Documentation</a>
+        </div>
+    </nav>
+
+    <!-- Main Narrative Block -->
+    <main role="main" class="main-content">
+        
+        <!-- Pillar 1 & 2: Form for Data Ingestion (POST) -->
+        <section class="form-section">
+            <article class="form-card">
+                <h2>Add New Internship Task</h2>
+                <p>Submit your daily tasks directly to the central development API engine.</p>
+                
+                <form id="taskForm">
+                    <div class="input-group">
+                        <label for="taskTitle">Task Title</label>
+                        <input type="text" id="taskTitle" placeholder="e.g., Implement JSON Validation" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="taskDesc">Task Description</label>
+                        <input type="text" id="taskDesc" placeholder="e.g., Create semantic validation layer..." required>
+                    </div>
+                    <button type="submit" class="btn-submit">Deploy Task</button>
+                </form>
+                <div id="formFeedback" class="feedback-message"></div>
+            </article>
+        </section>
+
+        <!-- Dynamic Data Retrieval Area (GET) -->
+        <section class="display-section">
+            <h2>Active System Tasks</h2>
+            <!-- CSS Grid will dynamically render inside this container -->
+            <div id="dynamicTasksContainer" class="content-grid">
+                <!-- Server tasks will be loaded here via JavaScript -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Terminal Metadata Footer -->
+    <footer role="contentinfo" class="footer-container">
+        <p>&copy; 2026 DecodeLabs Internship Program. Built with Absolute Integrity.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
