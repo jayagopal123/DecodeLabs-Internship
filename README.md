@@ -1,4 +1,5 @@
-# DecodeLabs Internship - Project 1
+# DecodeLabs Internship - Project 
+
 
 A responsive frontend interface built with HTML5, CSS3, and a small JavaScript interaction. The layout adapts across mobile, tablet, and desktop using Flexbox, CSS Grid, and media queries.
 
