@@ -12,26 +12,26 @@ A responsive frontend interface built with HTML5, CSS3, and JavaScript, paired w
 ## Project Structure
 
 - backend/
-	- package.json
-	- package-lock.json
-	- src/
-		- server.js
-		- routes/
-			- tasks.js
+  - package.json
+  - package-lock.json
+  - src/
+    - server.js
+    - routes/
+      - tasks.js
 - project1_frontend/
-	- index.html
-	- style.css
-	- script.js
+  - index.html
+  - style.css
+  - script.js
 
 ## How to Run
 
 1. Backend:
-	- Open a terminal in `backend/`.
-	- Run `npm install`.
-	- Run `npm start` (or `npm run dev` if configured).
+   - Open a terminal in `backend/`.
+   - Run `npm install`.
+   - Run `npm start` (or `npm run dev` if configured).
 2. Frontend:
-	- Open `project1_frontend/index.html` in any modern browser.
-	- Click the "Learn More" button to see the alert.
+   - Open `project1_frontend/index.html` in any modern browser.
+   - Click the "Learn More" button to see the alert.
 
 ## Tech Stack
 
